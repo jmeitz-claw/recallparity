@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recallparity"
+version = "1.0.0"
+description = "Measure whether multi-agent and multi-model memory keeps what matters across compactions and handoffs."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Jon Meitz"}]
+keywords = ["ai-agents", "memory", "compaction", "handoff", "multi-agent", "testing", "llm-eval"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+recallparity = "recallparity.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/jmeitz-claw/recallparity"
+Repository = "https://github.com/jmeitz-claw/recallparity"
+
+[tool.setuptools.packages.find]
+include = ["recallparity*"]
