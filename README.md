@@ -40,7 +40,9 @@ recallparity run --preset default-engineering --adapter a2a --reader negation-bl
 
 ## Upgrade to RecallParity Pro ($19)
 
-Get RecallParity Pro ($19) at https://meitzcraft7.gumroad.com/l/recallparity
+Get RecallParity Pro ($19) at https://meitzcraft7.gumroad.com/l/zxggzw
+
+RecallParity Pro is also included in the [Agent Safety Bundle](https://meitzcraft7.gumroad.com/l/cqzwpx) and the [Agent Dev Tools All-Access Bundle](https://meitzcraft7.gumroad.com/l/quhxsd).
 
 Pro adds **Minimal Pin-List + Before/After Replay Proof (`recallparity pin-list`)**, **RuleSurvival Half-Life (`recallparity survival`)**, **Cross-Model Parity Diff (`recallparity cross-model`)**, and **Self-Contained HTML Reports (`--format html`)**.
 
