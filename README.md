@@ -14,10 +14,10 @@ Measure whether multi-agent and multi-model memory actually keeps what matters a
 
 ## Install
 
-PyPI is not live yet. Install this release from GitHub:
+Install from PyPI ([recallparity on PyPI](https://pypi.org/project/recallparity/)):
 
 ```bash
-pip install git+https://github.com/jmeitz-claw/recallparity.git@v1.0.0
+pip install recallparity
 ```
 
 ## Quick Start

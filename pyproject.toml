@@ -32,5 +32,8 @@ recallparity = "recallparity.cli:main"
 Homepage = "https://github.com/jmeitz-claw/recallparity"
 Repository = "https://github.com/jmeitz-claw/recallparity"
 
+Issues = "https://github.com/jmeitz-claw/recallparity/issues"
+Pro = "https://meitzcraft7.gumroad.com/l/zxggzw"
+
 [tool.setuptools.packages.find]
 include = ["recallparity*"]
